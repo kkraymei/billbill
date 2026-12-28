@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 200" width="1080" height="200" role="img" aria-labelledby="title">
+  <title id="title">Illustrative match across two statements</title>
+  <g font-family="Arial, sans-serif">
+    <rect x="0" y="0" width="1080" height="200" rx="14" fill="#0e1725"/>
+    <text x="38" y="43" font-size="17" fill="#5ee2b1" font-weight="700" text-anchor="start">PAYMENT RECORDS</text>
+    <text x="710" y="43" font-size="17" fill="#5ee2b1" font-weight="700" text-anchor="start">EXCEL LEDGER</text>
+    <rect x="34" y="60" width="425" height="50" rx="8" fill="#1d293b"/>
+    <text x="54" y="93" font-size="21" fill="#f5f7fe" font-weight="500" text-anchor="start">Bank debit</text>
+    <text x="436" y="93" font-size="22" fill="#f5f7fe" font-weight="600" text-anchor="end">− 32.00</text>
+    <rect x="34" y="121" width="425" height="50" rx="8" fill="#1d293b"/>
+    <text x="54" y="154" font-size="21" fill="#f5f7fe" font-weight="500" text-anchor="start">Wallet receipt</text>
+    <text x="436" y="154" font-size="22" fill="#f5f7fe" font-weight="600" text-anchor="end">− 32.00</text>
+    <path d="M459 85H497Q516 85 516 103V128Q516 146 497 146H459M516 115H646" fill="none" stroke="#5ee2b1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M636 115h36m-9 -9 9 9-9 9" fill="none" stroke="#5ee2b1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="702" y="60" width="341" height="111" rx="8" fill="#1d293b"/>
+    <text x="726" y="105" font-size="23" fill="#f5f7fe" font-weight="500" text-anchor="start">Coffee shop</text>
+    <text x="1020" y="105" font-size="23" fill="#5ee2b1" font-weight="700" text-anchor="end">− 32.00</text>
+    <text x="726" y="145" font-size="19" fill="#acbcd2" font-weight="500" text-anchor="start">1 matched transaction</text>
+  </g>
+</svg>
